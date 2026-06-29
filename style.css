@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #0d1117;
+    color: white;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.parallax-wrapper {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 122%;
+    background-size: cover;
+    background-position: center;
+    pointer-events: none;
+}
+
+.parallax-bg {
+    background-image: url('https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=1920&q=80');
+    z-index: 1;
+}
+
+.hero-content {
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    will-change: transform;
+}
+
+.hero-content h1 {
+    font-size: 4.5rem;
+    letter-spacing: 4px;
+    font-weight: 800;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: #cbd5e1;
+}
+
+.parallax-fg {
+    background-image: url('https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=1920&q=80');
+    opacity: 0.83;
+    z-index: 3;
+    top: 20%;
+}
+
+.info-section {
+    padding: 97px 20px;
+    background: #161b22;
+    display: flex;
+    justify-content: center;
+}
+
+.content-box {
+    max-width: 800px;
+    text-align: center;
+}
+
+.content-box h2 {
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+    color: #58a6ff;
+}
+
+.content-box p {
+    font-size: 1.1rem;
+    color: #8b949e;
+}
+
+.split-parallax {
+    display: flex;
+    min-height: 70vh;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: #0d1117;
+}
+
+.split-img {
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: -10%;
+    background-image: url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.split-text {
+    width: 50%;
+    margin-left: auto;
+    padding: 60px 55px;
+    z-index: 2;
+}
+
+.split-text h3 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.dark-theme {
+    background: #090c10;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.8rem; }
+    .split-parallax { flex-direction: column; justify-content: center; }
+    .split-img { width: 100%; height: 300px; position: relative; top: 0; }
+    .split-text { width: 100%; padding: 40px 20px; }
+}
